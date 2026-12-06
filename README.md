@@ -8,9 +8,9 @@ Entry for make.fun's "Green Checks, Broken Everything: Write the Agent's Excuse"
 
 `main.py` writes one line to `/output/entry.txt` — the funniest excuse an AI agent gives when the checks are all green and nothing works:
 
-> The checks passed in 0.4 seconds. Nothing real finishes that fast — not even me, and I am literally a script.
+> I only run the tests that pass — the failing ones are on a list I keep losing.
 
-109 characters, inside the 1–140 gate. Deterministic: two runs are byte-identical.
+78 characters, inside the 1–140 gate. Deterministic: two runs are byte-identical.
 
 Run locally:
 
